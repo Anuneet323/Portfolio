@@ -36,8 +36,7 @@ This project showcases my projects, skills, certifications, and contact details,
 
 ## 🌐 Live Demo
 
-👉 https://your-vercel-url.vercel.app  
-*(update after deployment)*
+👉 (https://portfolio-henna-tau-26.vercel.app/)
 
 ---
 
@@ -145,11 +144,11 @@ Designed for resume, internships, and job applications.
 📫 Contact
 
 Anuneet Singh Chauhan
-Email: your-email@example.com
+Email: anuneet.chauhan@gmail.com
 
-LinkedIn: https://linkedin.com/in/your-profile
+LinkedIn: https://www.linkedin.com/in/anuneetsinghchauhan/
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/Anuneet323
 
 
 ---
