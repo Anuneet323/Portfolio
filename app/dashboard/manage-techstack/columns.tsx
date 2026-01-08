@@ -59,13 +59,17 @@ export const columns: ColumnDef<Techstack>[] = [
       const tech = row.original
       return (
         <div className="h-10 w-10 relative">
-          <Image
-            src={tech.imageUrl}
-            alt={tech.title}
-            fill
-            className="object-contain"
-            unoptimized={true}
-          />
+          {tech.imageUrl ? (
+  <Image
+    src={tech.imageUrl}
+    alt={tech.title}
+    fill
+    className="object-contain"
+  />
+) : (
+  <div className="h-full w-full bg-muted rounded-md" />
+)}
+
         </div>
       )
     }

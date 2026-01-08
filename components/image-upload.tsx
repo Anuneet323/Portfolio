@@ -25,8 +25,16 @@ const ImageUpload: React.FC<ImageUploadProps> = ({
     setIsMounted(true)
   }, [])
 
-  const onUpload = (result: any) => {
-    onChange(result.info.secure_url)
+  // ✅ FIXED: safe Cloudinary result handling
+  const handleUpload = (result: any) => {
+    const url =
+      result?.info?.secure_url ||
+      result?.secure_url ||
+      result?.url
+
+    if (url) {
+      onChange(url)
+    }
   }
 
   if (!isMounted) {
@@ -64,27 +72,25 @@ const ImageUpload: React.FC<ImageUploadProps> = ({
           </div>
         )}
       </div>
-      <CldUploadWidget
-        onUpload={onUpload}
-        uploadPreset={process.env.NEXT_PUBLIC_UPLOAD_PRESET}
-      >
-        {({ open }) => {
-          const onClick = () => {
-            open()
-          }
 
-          return (
-            <Button
-              type="button"
-              disabled={disabled}
-              variant="secondary"
-              onClick={onClick}
-            >
-              <ImagePlus className="h-4 w-4 mr-2" />
-              Upload an Image
-            </Button>
-          )
-        }}
+      {/* ✅ FIXED: correct widget usage */}
+      <CldUploadWidget
+        uploadPreset={process.env.NEXT_PUBLIC_UPLOAD_PRESET}
+        onUpload={handleUpload}
+      >
+        {({ widget }) => (
+          <Button
+            type="button"
+            variant="secondary"
+            disabled={disabled}
+            onClick={() => {
+              widget?.open()
+            }}
+          >
+            <ImagePlus className="h-4 w-4 mr-2" />
+            Upload an Image
+          </Button>
+        )}
       </CldUploadWidget>
     </div>
   )

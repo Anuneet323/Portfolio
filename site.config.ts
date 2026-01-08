@@ -38,25 +38,36 @@ const YOUR_SITE_URL = "https://yourdomain.com"; // Update this with your actual 
 
 
 export const siteConfig = {
-  name: `${YOUR_NAME} - ${YOUR_POSITION}`,
-  description: `${YOUR_INTRODUCTION}, Specializing in ${YOUR_SKILLS.join(", ")} and ${YOUR_SOFT_SKILLS.join(", ")}`,
+  name: "Anuneet Singh Chauhan - Portfolio",
+
+  description:
+    "B.Tech student and full-stack developer specializing in MERN stack, backend APIs, and cloud basics.",
+
   logo: {
-    url: "/favicon-dark.svg", // Fallback logo if needed
-    href: "/favicon-dark.svg" // Fallback href if needed
+    url: "/favicon-dark.svg",
+    href: "/favicon-dark.svg",
   },
+
   meta: {
-    keywords: `${YOUR_NAME}, ${MORE_KEYWORDS}, ${YOUR_POSITION}, ${YOUR_SKILLS}, ${YOUR_SOFT_SKILLS}, ${YOUR_UNIVERSITY}, ${YOUR_GENDER}, ${YOUR_SITE_URL}`,
-    author: YOUR_NAME,
+    keywords:
+      "Anuneet Singh Chauhan, Full Stack Developer, MERN Stack, React, Node.js, MongoDB, Portfolio, B.Tech Student",
+
+    author: "Anuneet Singh Chauhan",
+
     viewport: "width=device-width, initial-scale=1",
-    "og:title": `${YOUR_NAME} - ${YOUR_POSITION}`,
-    "og:description": `${YOUR_INTRODUCTION}`,
+
+    "og:title": "Anuneet Singh Chauhan - Portfolio",
+    "og:description":
+      "Full-stack developer with experience in MERN stack, APIs, and cloud fundamentals.",
     "og:type": "website",
-    "og:url": YOUR_SITE_URL,
+    "og:url": "https://your-vercel-url.vercel.app",
     "og:image": "/favicon-dark.svg",
+
     "twitter:card": "summary_large_image",
-    "twitter:title": `${YOUR_NAME} - ${YOUR_POSITION}`,
-    "twitter:description": `${YOUR_INTRODUCTION}, Specializing in ${YOUR_SKILLS.join(", ")} and ${YOUR_SOFT_SKILLS.join(", ")}`,
-    "twitter:image": "/favicon-dark.svg"
+    "twitter:title": "Anuneet Singh Chauhan - Portfolio",
+    "twitter:description":
+      "Full-stack developer with experience in MERN stack, APIs, and cloud fundamentals.",
+    "twitter:image": "/favicon-dark.svg",
   },
   structuredData: {
     "@context": "https://schema.org",

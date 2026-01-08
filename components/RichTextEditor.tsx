@@ -38,7 +38,7 @@ const RichTextEditor: React.FC<RichTextEditorProps> = ({
   const formats = [
     'header',
     'bold', 'italic', 'underline', 'strike',
-    'list', 'bullet', 'indent',
+    'list', 'list', 'indent',
     'color', 'background',
     'align',
     'link', 'image'
